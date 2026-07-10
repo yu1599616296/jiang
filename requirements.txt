@@ -1,0 +1,11 @@
+customtkinter>=5.2.0
+
+paddlespeech
+
+paddlepaddle
+
+numpy
+
+soundfile
+
+pydub
